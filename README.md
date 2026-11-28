@@ -28,19 +28,19 @@ Belgrade, Serbia · Remote or relocation · **Open to CIO, Head of Trading and t
 
 ### What I Build
 
-**[TSFC](https://tsfc.io)** · Co-founder & Chief Investment Officer
+**[TSFC](https://tsfc.io)** · Co-founder & Chief Investment Officer<br>
 Swiss trading-technology company. Systematic strategies on live capital, copy-trading and portfolio-analytics platform with iOS, Android and web apps.
 
-**Proprietary research & execution platform** · Architect
+**Proprietary research & execution platform** · Architect<br>
 Pattern detection, backtesting and live execution across 2,000+ instruments. Private, details under NDA.
 
-**[Digital Assets Capital](https://da-capital.io)** · Founder (2020–2026)
+**[Digital Assets Capital](https://da-capital.io)** · Founder (2020–2026)<br>
 IT and research company: trading systems, software development, market research.
 
-**[smik.ai](https://smik.ai)** · Co-founder & Advisor
+**[smik.ai](https://smik.ai)** · Co-founder & Advisor<br>
 AI social-media management platform.
 
-**[Project Armor](https://project-armor.io)** · Co-founder
+**[Project Armor](https://project-armor.io)** · Co-founder<br>
 Data-driven computer club in Warsaw: software stack, analytics, franchise CRM.
 
 ### Open Source
