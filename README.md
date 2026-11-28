@@ -1,16 +1,16 @@
 <div align="center">
 
-# Pavel Gusinski
+# Pavel Gusev (Gusinski)
 
-**Entrepreneur & Quant Trader**
+**Chief Investment Officer & Trading Systems Builder**
 
-Building AI-driven products at the intersection of finance, blockchain, and automation
+Systematic strategies, trading infrastructure and AI-native engineering for digital assets
 
 [![Website](https://img.shields.io/badge/gusinski.pro-000?style=for-the-badge&logo=safari&logoColor=white)](https://gusinski.pro)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/p-gusev)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/gusinski_pro)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@gusinskipro)
-[![Twitter](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/gusinski_pro)
+[![X](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/gusinski_pro)
 
 </div>
 
@@ -18,41 +18,42 @@ Building AI-driven products at the intersection of finance, blockchain, and auto
 
 ### About
 
-<img src="https://flagcdn.com/20x15/ch.png" alt="Switzerland">&nbsp;Switzerland&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://flagcdn.com/20x15/pl.png" alt="Poland">&nbsp;Poland&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://flagcdn.com/20x15/il.png" alt="Israel">&nbsp;Israel
+Belgrade, Serbia · Remote or relocation · **Open to CIO, Head of Trading and trading-product roles**
 
-🏗️ Building AI-driven products in finance & blockchain<br>
-📈 8+ years in crypto & quantitative trading<br>
-🎓 MGIMO — IT in International Business<br>
-🎤 Speaker at digital economy forums<br>
-🏫 Former lecturer on blockchain & DeFi (MGIMO, SPBU)
+- 8+ years in digital assets and systematic trading
+- Research to live capital: data, backtesting, execution, risk, product
+- MGIMO, Economics (IT in International Business)
+- Former lecturer on blockchain and DeFi (MGIMO, SPbU), speaker at blockchain weeks
+- On-chain since 2023: [GTrust on DeBank](https://debank.com/profile/0xe608582ee087fb1eb30bd765394e3198193428d9), peak rank around #200 during the airdrop-farming cycle
 
 ### What I Build
 
-**[TSFC](https://tsfc.io)** — CEO & Co-founder
-Web3 trading platform with proprietary AI-driven counter-trend system leveraging three original geometric market models. Switzerland.
+**[TSFC](https://tsfc.io)** · Co-founder & Chief Investment Officer
+Swiss trading-technology company. Systematic strategies on live capital, copy-trading and portfolio-analytics platform with iOS, Android and web apps.
 
-**[Digital Assets Capital](https://da-capital.io)** — CEO & Founder
-Private IT-research company: trading strategies, software development, market research, and private investments in digital projects.
+**Proprietary research & execution platform** · Architect
+Pattern detection, backtesting and live execution across 2,000+ instruments. Private, details under NDA.
 
-**[smik.ai](https://smik.ai)** — Co-founder & CTO
-AI-powered Social Media Management platform. Auto-generates content, schedules posts, and manages multiple brands from a single dashboard.
+**[Digital Assets Capital](https://da-capital.io)** · Founder (2020–2026)
+IT and research company: trading systems, software development, market research.
 
-**[Project Armor](https://project-armor.io)** — Co-founder
-First data-driven computer club in Warsaw — an experiment in digitalization and AI-powered automation of a real-world business.
+**[smik.ai](https://smik.ai)** · Co-founder & Advisor
+AI social-media management platform.
 
-### Pet Projects
+**[Project Armor](https://project-armor.io)** · Co-founder
+Data-driven computer club in Warsaw: software stack, analytics, franchise CRM.
 
-**[tasqo.ai](https://tasqo.ai)** — Personal AI assistant in Telegram that manages email, calendar, tasks, and documents on your behalf.
+### Open Source
 
-**[vibecoding-tips](https://github.com/ProfitChef/vibecoding-tips)** — Curated collection of tips and best practices for vibe coding with AI assistants.
+**[strategy-performance-analyzer](https://github.com/ProfitChef/strategy-performance-analyzer)** · Python tool for strategy performance analysis from CSV exports
 
-**[strategy-performance-analyzer](https://github.com/ProfitChef/strategy-performance-analyzer)** — Python tool for analyzing trading strategy performance from CSV exports.
+**[TeleBind](https://github.com/ProfitChef/TeleBind)** · Framework to bind Telegram bots to admin panels
 
-**[TeleBind](https://github.com/ProfitChef/TeleBind)** — Lightweight framework to bind Telegram bots to admin panels.
+**[vibecoding-tips](https://github.com/ProfitChef/vibecoding-tips)** · Practices for building with AI coding agents
 
-### Current Research
+### Research
 
-**[The Mathematical Failure of Risk-Adjusted Performance Metrics in Cryptocurrency Markets](https://medium.com/@tsfc.io/the-mathematical-failure-of-risk-adjusted-performance-metrics-in-cryptocurrency-markets-a-19649928900f)** — A study on why Sharpe, Sortino, and Calmar ratios systematically fail in non-Gaussian crypto environments.
+**[The Mathematical Failure of Risk-Adjusted Performance Metrics in Cryptocurrency Markets](https://medium.com/@tsfc.io/the-mathematical-failure-of-risk-adjusted-performance-metrics-in-cryptocurrency-markets-a-19649928900f)** · Why Sharpe, Sortino and Calmar fail in non-Gaussian crypto markets.
 
 ### Tech Stack
 
