@@ -9,7 +9,6 @@ Systematic strategies, trading infrastructure and AI-native engineering for digi
 [![Website](https://img.shields.io/badge/gusinski.pro-000?style=for-the-badge&logo=safari&logoColor=white)](https://gusinski.pro)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/p-gusev)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/gusinski_pro)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@gusinskipro)
 [![X](https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/gusinski_pro)
 
 </div>
@@ -18,7 +17,7 @@ Systematic strategies, trading infrastructure and AI-native engineering for digi
 
 ### About
 
-Belgrade, Serbia · Remote or relocation · **Open to CIO, Head of Trading and trading-product roles**
+<img src="https://flagcdn.com/20x15/ch.png" alt="Switzerland">&nbsp;Switzerland&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://flagcdn.com/20x15/pl.png" alt="Poland">&nbsp;Poland&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://flagcdn.com/20x15/il.png" alt="Israel">&nbsp;Israel
 
 - 8+ years in digital assets and systematic trading
 - Research to live capital: data, backtesting, execution, risk, product
